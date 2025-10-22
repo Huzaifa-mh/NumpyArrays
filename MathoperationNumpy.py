@@ -1,24 +1,24 @@
 import numpy as np
 
 def MathoperationNumpy():   
-    # arr = np.array([10, 20, 30])
-    # print(arr + 5)
+    arr = np.array([10, 20, 30])
+    print(arr + 5)
     # ham koi beh operation perform ker sakte ha numpy ke array me hame loop use kerne ke need nhi ha. numpy automatically sab element hu access ker ke
     # update ker de ga
     # print(arr)
     
     
-    #----Aggregation Function
+    # ----Aggregation Function
     array = np.array([10, 20, 30, 40])
-    # print(f"Sum of the array = {np.sum(array)}")
-    # print(f"Mean of the array = {np.mean(array)}")
-    # print(f"Minimum of the array = {np.min(array)}")
-    # print(f"Maximum of the array = {np.max(array)}")
-    # print(f"Variance of the array = {np.var(array)}")
-    # print(f"Standard Deviation of the array = {np.std(array)}")
-    # print(f"product of the array = {np.prod(array)}")
-    # print(f"Cummulative product of the array = {np.cumprod(array)}")
-    # print(f"Cummulative sum of the array = {np.cumsum(array)}")
+    print(f"Sum of the array = {np.sum(array)}")
+    print(f"Mean of the array = {np.mean(array)}")
+    print(f"Minimum of the array = {np.min(array)}")
+    print(f"Maximum of the array = {np.max(array)}")
+    print(f"Variance of the array = {np.var(array)}")
+    print(f"Standard Deviation of the array = {np.std(array)}")
+    print(f"product of the array = {np.prod(array)}")
+    print(f"Cummulative product of the array = {np.cumprod(array)}")
+    print(f"Cummulative sum of the array = {np.cumsum(array)}")
     
     # Practice for a scenario in which i have given the average daily temperature of 2 cities for 1 week
     cityA_temp = np.array([30, 32, 31, 29, 30, 31, 32])

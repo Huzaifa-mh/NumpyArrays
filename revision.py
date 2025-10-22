@@ -1,15 +1,15 @@
 def revision():
    # this is a list
     classList = ["A", "B", "C","D", "A"]
-    # print(classList)
-    # print(len(classList))
-    # print(classList[0])
+    print(classList)
+    print(len(classList))
+    print(classList[0])
 
 # this is a tuple
     fruitTuple = ("Mango", "Apple", "Banana", " Apple")
-    # print(fruitTuple)
-    # print(len(fruitTuple))
-    # print(type(fruitTuple))
+    print(fruitTuple)
+    print(len(fruitTuple))
+    print(type(fruitTuple))
     
 # this is a set
     numberSet = {1, 2,3,4,5,6,1}
